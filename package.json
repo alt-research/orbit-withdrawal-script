@@ -1,0 +1,17 @@
+{
+  "name": "orbit-withdrawal-script",
+  "version": "1.0.0",
+  "description": "Execute withdrawals from Arbitrum Orbit chains (BoLD-compatible)",
+  "main": "execute_withdrawal_manual.ts",
+  "scripts": {
+    "execute": "ts-node execute_withdrawal_manual.ts"
+  },
+  "dependencies": {
+    "ethers": "^5.7.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
